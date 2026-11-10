@@ -67,6 +67,26 @@ Retrieval-Augmented Generation pipeline for technical document analysis and quer
 
 ---
 
+### 🧪 AI Test Case Harmonizer - Test Quality & Automation Readiness
+**Applied NLP, Software Testing & Human-Centered Evaluation**
+
+Platform for analyzing functional test repositories, identifying duplicate candidates, standardizing scenarios into reusable keywords, and assessing automation readiness.
+
+**Key Features**:
+- Import test cases from CSV, Excel, JSON, or text
+- Semantic similarity analysis, candidate grouping, and duplicate detection
+- Human-reviewed scenario standardization and keyword catalog
+- Automation-readiness scoring, quality dashboard, and exportable results
+- Blind dual-annotator protocol prepared for 1,891 test-case pairs
+
+**Technical Stack**: Python, Streamlit, FastAPI, scikit-learn, pandas, pytest
+
+**Evaluation Status**: Human annotations are pending; no domain-level precision, recall, or F1 results are claimed.
+
+[![View Project](https://img.shields.io/badge/View-Project-blue?style=flat-square)](https://github.com/Eya-Manaa2/AI-TestCase-Harmonizer)
+
+---
+
 ### 🌍 DALIL - Inclusive Social Services Guide
 **Civic Tech, Accessibility & AI**
 
