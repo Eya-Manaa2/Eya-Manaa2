@@ -28,6 +28,7 @@ Telecommunications Engineering student focused on applied AI, with hands-on work
 - **Computer Vision**: Hand detection, gesture recognition, image segmentation, real-time inference, Edge AI
 - **Deep Learning**: YOLO architectures, neural network design, model optimization, data augmentation
 - **Real-Time AI Systems**: Mobile deployment, TensorFlow Lite, performance optimization
+- **Scientific Machine Learning**: Neural emulators of physics simulations, surrogate modeling, uncertainty quantification
 
 ---
 
@@ -47,6 +48,25 @@ Research project for recognizing 26 words from Tunisian Sign Language with real-
 **Technical Stack**: Python, YOLOv8, TensorFlow Lite, Flutter, OpenCV
 
 [![View Project](https://img.shields.io/badge/View-Project-blue?style=flat-square)](https://github.com/Eya-Manaa2/P2M-Pose-to-Movement)
+
+---
+
+### 🌍 AtmoEmu - Neural Emulator for Infrared Radiative Transfer
+**Scientific Machine Learning, Physics Simulation & PyTorch**
+
+Neural emulator of a line-by-line infrared radiative transfer model: a NumPy physics code computes top-of-atmosphere radiance for layered atmospheres, and PyTorch networks learn to reproduce it orders of magnitude faster.
+
+**Key Results**:
+- Physics reference: 50-layer hydrostatic atmospheres, ~3,200 spectral lines with Voigt profiles, Beer-Lambert transmission, Planck emission, 200 IR channels (5.7–18 µm)
+- 11,000 simulated atmospheres, with held-out test and out-of-distribution (warmer, more humid, CO₂-rich) sets
+- 0.047 K brightness-temperature RMSE on unseen atmospheres (multi-output MLP), 0.14 K with a FiLM-conditioned MLP
+- ×17,900 speedup over the reference (14 µs vs 258 ms per atmosphere on one CPU core)
+- 45 training runs over 2–3 seeds: architecture ablations, data scaling, and a VAE with calibrated uncertainty
+- 53 unit tests against physical laws (Stefan-Boltzmann, Kirchhoff, convergence order)
+
+**Technical Stack**: Python, NumPy, PyTorch, Matplotlib, pytest
+
+[![View Project](https://img.shields.io/badge/View-Project-blue?style=flat-square)](https://github.com/Eya-Manaa2/AtmoEmu)
 
 ---
 
@@ -414,4 +434,4 @@ Open to research collaborations in:
 
 ---
 
-*Last Updated: October 2026*
+*Last Updated: December 2026*
